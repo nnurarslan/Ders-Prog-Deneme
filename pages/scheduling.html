@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <title>Ders Programı - Ders Programı</title>
+  <link rel="stylesheet" href="../assets/css/base.css" />
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="sidebar__logo">Ders Programı</div>
+      <nav class="sidebar__nav">
+        <a href="dashboard.html" class="sidebar__link">Dashboard</a>
+        <a href="faculties.html" class="sidebar__link">Fakülteler</a>
+        <a href="departments.html" class="sidebar__link">Bölümler</a>
+        <a href="instructors.html" class="sidebar__link">Öğretim Elemanları</a>
+        <a href="courses.html" class="sidebar__link">Dersler</a>
+        <a href="classrooms.html" class="sidebar__link">Derslikler</a>
+        <a href="time-slots.html" class="sidebar__link">Zaman Dilimleri</a>
+        <a href="program-classes.html" class="sidebar__link">Sınıf/Şube</a>
+        <a href="course-offerings.html" class="sidebar__link">Açılan Dersler</a>
+        <a href="scheduling.html" class="sidebar__link sidebar__link--active">Ders Programı</a>
+      </nav>
+    </aside>
+
+    <div class="main">
+      <header class="topbar">
+        <div class="topbar__title">Ders Programı</div>
+      </header>
+
+      <main class="content">
+        <section class="card">
+  <div class="card__header">
+    <h1>Ders Programı (Örnek Grid)</h1>
+  </div>
+  <div class="card__body">
+    <div id="schedule-table"></div>
+  </div>
+</section>
+<script type="module">
+  import { initSchedulingPage } from '../assets/js/domain/scheduling.js';
+  initSchedulingPage();
+</script>
+
+      </main>
+    </div>
+  </div>
+</body>
+</html>
